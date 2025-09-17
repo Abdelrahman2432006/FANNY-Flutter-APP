@@ -1,0 +1,2 @@
+Z:/New folder/FANNY-FLutter-APP/android/app/.cxx/RelWithDebInfo/6ie4u3r1/x86_64/CMakeFiles/edit_cache.dir
+Z:/New folder/FANNY-FLutter-APP/android/app/.cxx/RelWithDebInfo/6ie4u3r1/x86_64/CMakeFiles/rebuild_cache.dir

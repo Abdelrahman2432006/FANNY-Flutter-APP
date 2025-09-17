@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "187700760285",
+    "project_id": "fanny-project-gdg",
+    "storage_bucket": "fanny-project-gdg.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187700760285:android:f6a39c19810d31039bd534",
+        "android_client_info": {
+          "package_name": "com.example.fani_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187700760285-773ahnhncm8jdbinv5jibj6b1r4mcgg2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fani_project",
+            "certificate_hash": "f5f2a8695b357b4e65ff09aaf448cdf81142d817"
+          }
+        },
+        {
+          "client_id": "187700760285-mn8g586p9p4mnb21c9so6a4tgeok8n6c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5h-bwSI5B57dn2EYCMHJBv1hUj0twtVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187700760285-mn8g586p9p4mnb21c9so6a4tgeok8n6c.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "187700760285-a0bv4igjl4cd5b1ur60mpn29kjrmr1ah.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.faniProject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,2 @@
+Z:/New folder/FANNY-FLutter-APP/android/app/.cxx/Debug/6y1q6h2s/armeabi-v7a/CMakeFiles/edit_cache.dir
+Z:/New folder/FANNY-FLutter-APP/android/app/.cxx/Debug/6y1q6h2s/armeabi-v7a/CMakeFiles/rebuild_cache.dir
